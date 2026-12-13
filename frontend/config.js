@@ -10,7 +10,7 @@ window.LETRA_AMIGA_CONFIG = Object.assign(
   {
     apiBaseUrl: "",
     usePolly: true,
-    pollyVoiceId: "Mia",
+    pollyVoiceId: "Andres",
     requestTimeoutMs: 12000
   },
   window.LETRA_AMIGA_CONFIG || {}
