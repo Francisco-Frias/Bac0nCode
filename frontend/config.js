@@ -8,7 +8,7 @@
  */
 window.LETRA_AMIGA_CONFIG = Object.assign(
   {
-    apiBaseUrl: "",
+    apiBaseUrl: "https://oljzexy6hk.execute-api.us-east-1.amazonaws.com/prod",
     usePolly: true,
     pollyVoiceId: "Andres",
     requestTimeoutMs: 12000
